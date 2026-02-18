@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+}
+
+h3{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    overflow: hidden;
+}
+
+
+.score-container{
+    background-color: #080001;
+    color: #F94F6D;
+}
+
+.score-text{
+    font-size: 80px;
+    font-family: "VT323", monospace;
+    padding: 10px 20px 10px 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.increment-button-container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    margin-right: 8px;
+}
+
+.increment-btn{
+    border: 2px solid #9AABD8; /* border around buttons */
+    padding: 12px 15px 12px 18px; /* manages spacing around buttons */
+    margin-left: 8px;
+    margin-right: 3px;
+    margin-top: 10px;
+    background-color: transparent; /* sets background to nothing */
+    color: #9AABD8;
+    border-radius: 5px;
+    display: flex; /* use flexbox */
+    justify-content: center; /* center the text inside the button */
+    font-size: 20px;
+}
+
+.winner {
+    background-color: #ffd700
+}
+
+
